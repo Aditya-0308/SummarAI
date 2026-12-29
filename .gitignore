@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.ipynb_checkpoints/
+# Model weights and caches (download at runtime)
+.cache/
+huggingface/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+# Generated downloads and OS files
+flagged/
+gradio_cached_examples/
+SummarAI_Summary.txt
+.DS_Store
+Thumbs.db
