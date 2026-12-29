@@ -12,6 +12,10 @@ interface. Developed by **Aditya Chauhan**, B.Tech CSE, as an LLM course project
 ![Gradio](https://img.shields.io/badge/Gradio-6.33.1-6366F1)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+## Application Preview
+<img width="1122" height="866" alt="summarai-demo" src="https://github.com/user-attachments/assets/617ef8a3-3886-4023-b2c6-9671b63d9f62" />
+*SummarAI demonstrating a 76.09% word-count reduction, compressing 138 words into a 33-word summary.*
+
 ## Features
 
 - Abstractive summarisation with [facebook/bart-large-cnn](https://huggingface.co/facebook/bart-large-cnn).
